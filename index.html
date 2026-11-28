@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Adventkalender</title>
+<link rel="preload" href="fonts/cormorant-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow" id="year">Dezember</p>
+    <h1>Adventkalender</h1>
+    <span class="rule"></span>
+    <p class="lead">Vierundzwanzig Türchen. Jeden Tag ein Gedanke, der bleibt.</p>
+  </header>
+
+  <section id="login" class="gate">
+    <label class="eyebrow" for="pw">Passwort</label>
+    <input id="pw" type="password" autocomplete="off">
+    <button class="btn" id="go">Entsperren</button>
+    <p class="err" id="err" role="alert"></p>
+  </section>
+
+  <section id="cal" hidden>
+    <div class="grid" id="grid"></div>
+    <div class="panel" aria-live="polite">
+      <p class="eyebrow" id="p-eyebrow"></p>
+      <h2 id="p-title"></h2>
+      <p class="quote" id="p-quote"></p>
+    </div>
+    <div class="tools">
+      <label id="tools-preview"><input type="checkbox" id="preview"> Alle Türchen testen</label>
+      <button class="link" id="lock">Sperren</button>
+    </div>
+  </section>
+</main>
+<footer class="foot"><a href="impressum.html">Impressum</a><span>·</span><a href="datenschutz.html">Datenschutz</a></footer>
+<script src="js/script.js"></script>
+</body>
+</html>
